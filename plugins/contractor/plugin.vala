@@ -30,7 +30,7 @@ public struct Files.Plugins.ContractEntry {
     string submenu;
 }
 
-[DBus (name = "io.elementary.Contractor")]
+[DBus (name = "org.orbylis.Contractor")]
 private interface Files.Plugins.ContractorService : Object {
     public abstract ContractEntry[] get_contract_entries_by_mimelist_and_file_size (
         string[] mime_types, int64 file_size
@@ -78,7 +78,7 @@ public class Files.Plugins.Contractor : Files.Plugins.Base {
         ContractEntry[] contracts;
         try {
             if (service == null) {
-                service = Bus.get_proxy_sync (BusType.SESSION, "io.elementary.Contractor", "/io/elementary/contractor");
+                service = Bus.get_proxy_sync (BusType.SESSION, "org.orbylis.Contractor", "/org/orbylis/contractor");
             }
 
             try {

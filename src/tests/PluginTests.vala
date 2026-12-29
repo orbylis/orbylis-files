@@ -11,7 +11,7 @@ public struct Contract {
 }
 
 /* A stand-in for Contractor */
-[DBus (name = "io.elementary.Contractor")]
+[DBus (name = "org.orbylis.Contractor")]
 public class FakeContractor : Object {
     private static string ran = "";
 
@@ -81,9 +81,9 @@ void* serve () {
             BusType.SESSION.get_address_sync (),
             DBusConnectionFlags.AUTHENTICATION_CLIENT | DBusConnectionFlags.MESSAGE_BUS_CONNECTION
         );
-        connection.register_object ("/io/elementary/contractor", new FakeContractor ());
+        connection.register_object ("/org/orbylis/contractor", new FakeContractor ());
         connection.call_sync ("org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus", "RequestName",
-                              new Variant ("(su)", "io.elementary.Contractor", 0), null, DBusCallFlags.NONE, -1);
+                              new Variant ("(su)", "org.orbylis.Contractor", 0), null, DBusCallFlags.NONE, -1);
         connection.register_object ("/org/orbylis/Tailscale1", new FakeTailscale ());
         connection.call_sync ("org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus", "RequestName",
                               new Variant ("(su)", "org.orbylis.tailscale", 0), null, DBusCallFlags.NONE, -1);
