@@ -35,7 +35,7 @@ private interface Files.Plugins.ContractorService : Object {
     public abstract ContractEntry[] get_contract_entries_by_mimelist_and_file_size (
         string[] mime_types, int64 file_size
     ) throws GLib.Error;
-    /* Also leaves out actions that do not apply where the items are (Oculus's Contractor) */
+    /* Also leaves out actions that do not apply where the items are (Orbylis's Contractor) */
     public abstract ContractEntry[] get_contract_entries_for_uris (
         string[] uris, string[] mime_types, int64 file_size
     ) throws GLib.Error;

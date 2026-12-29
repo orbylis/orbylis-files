@@ -373,7 +373,7 @@ public class Sidebar.MountItem : Sidebar.BookmarkItem {
         try {
             info = yield root.query_filesystem_info_async ("filesystem::*");
 
-            /* Oculus Desktop: on a bootc/composefs image "/" is a tiny read-only overlay that always reports
+            /* Orbylis Desktop: on a bootc/composefs image "/" is a tiny read-only overlay that always reports
              * 100% full. Report the filesystem holding the user's data (the home directory) instead.
              * Removal condition: upstream handles read-only composefs/overlay roots. */
             if (root.get_path () == "/") {

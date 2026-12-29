@@ -1,0 +1,7 @@
+[Unit]
+Description=Portal service (Files)
+
+[Service]
+Type=dbus
+BusName=org.freedesktop.impl.portal.desktop.orbylis.files
+ExecStart=@bindir@/org.orbylis.files --portal

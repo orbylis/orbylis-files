@@ -1,11 +1,11 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  */
 
 /* At login the desktop portal starts the file chooser and waits for it, so the chooser must not wait for the portal */
 
-const string CHOOSER_NAME = "org.freedesktop.impl.portal.desktop.oculus.files";
+const string CHOOSER_NAME = "org.freedesktop.impl.portal.desktop.orbylis.files";
 /* Well under the 25 seconds a call to a service that is starting takes to give up */
 const int LIMIT_SECONDS = 10;
 

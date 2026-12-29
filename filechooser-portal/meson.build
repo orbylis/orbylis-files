@@ -19,7 +19,7 @@ if (systemd_dep.found () and systemd_systemduserunitdir != 'no')
     endif
 
   configure_file(
-      input: 'com.oculusdesktop.files.xdg-desktop-portal.service.in',
+      input: 'org.orbylis.files.xdg-desktop-portal.service.in',
       output: '@BASENAME@',
       configuration: conf_data,
       install: true,
@@ -28,12 +28,12 @@ if (systemd_dep.found () and systemd_systemduserunitdir != 'no')
 endif
 
 install_data(
-    'com.oculusdesktop.files.portal',
+    'org.orbylis.files.portal',
     install_dir: join_paths(get_option('prefix'), get_option('datadir'), 'xdg-desktop-portal', 'portals')
 )
 
 configure_file(
-    input: 'org.freedesktop.impl.portal.desktop.oculus.files.service.in',
+    input: 'org.freedesktop.impl.portal.desktop.orbylis.files.service.in',
     output: '@BASENAME@',
     configuration: conf_data,
     install: true,

@@ -100,7 +100,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
         icon_name = "system-file-manager";
         title = _(APP_TITLE);
 
-        var app_settings = new Settings ("io.elementary.files.preferences");
+        var app_settings = new Settings ("org.orbylis.files.preferences");
         add_action (app_settings.create_action ("restore-tabs"));
         add_action (app_settings.create_action ("show-file-preview"));
         add_action (app_settings.create_action ("show-hiddenfiles"));
@@ -166,7 +166,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
         build_window ();
 
         int width, height;
-        var app_preferences = new Settings ("io.elementary.files.preferences");
+        var app_preferences = new Settings ("org.orbylis.files.preferences");
         app_preferences.get ("window-size", "(ii)", out width, out height);
         default_width = width;
         default_height = height;
@@ -205,7 +205,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
             margin_end = 20
         };
 
-        var app_preferences = new Settings ("io.elementary.files.preferences");
+        var app_preferences = new Settings ("org.orbylis.files.preferences");
         view_switcher.set_mode (app_preferences.get_enum ("default-viewmode"));
 
         location_bar = new Chrome.LocationBar ();
@@ -1067,7 +1067,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
                 break;
         }
 
-        return new Settings ("io.elementary.files.preferences").get_enum (
+        return new Settings ("org.orbylis.files.preferences").get_enum (
             "default-viewmode"
         );
     }
@@ -1093,7 +1093,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
             return; //TODO Save all windows
         }
 
-        var app_preferences = new Settings ("io.elementary.files.preferences");
+        var app_preferences = new Settings ("org.orbylis.files.preferences");
 
         var sidebar_width = int.max (
             lside_pane.get_position (),
@@ -1123,7 +1123,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
     private void save_tabs () {
         /* Do not overwrite existing settings if history or restore-tabs is off
          * or is admin window */
-        var app_preferences = new Settings ("io.elementary.files.preferences");
+        var app_preferences = new Settings ("org.orbylis.files.preferences");
         if (
             !Files.Preferences.get_default ().remember_history ||
             !app_preferences.get_boolean ("restore-tabs") ||
@@ -1158,7 +1158,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
             return;
         }
 
-        new Settings ("io.elementary.files.preferences").set_int (
+        new Settings ("org.orbylis.files.preferences").set_int (
             "active-tab-position",
             tab_view.get_page_position (tab_view.selected_page)
         );
@@ -1166,7 +1166,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
 
     private async uint restore_tabs () {
         /* Do not restore tabs more than once or if various conditions not met */
-        var app_preferences = new Settings ("io.elementary.files.preferences");
+        var app_preferences = new Settings ("org.orbylis.files.preferences");
         if (
             tabs_restored ||
             !is_first_window ||
@@ -1292,7 +1292,7 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
         view_mode_action.set_enabled (current_container.can_show_folder);
         view_mode_action.change_state (new Variant.uint32 (mode));
 
-        new Settings ("io.elementary.files.preferences").set_enum (
+        new Settings ("org.orbylis.files.preferences").set_enum (
             "default-viewmode", mode
         );
     }

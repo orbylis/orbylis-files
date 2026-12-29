@@ -66,7 +66,7 @@ void test_view_modes () {
         assert_cmpstr (here (), CompareOperator.EQ, root);
     }
 
-    var settings = new Settings ("io.elementary.files.preferences");
+    var settings = new Settings ("org.orbylis.files.preferences");
     assert_cmpint (settings.get_enum ("default-viewmode"), CompareOperator.EQ, Files.ViewMode.ICON);
 }
 

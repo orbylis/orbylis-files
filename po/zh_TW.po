@@ -1579,7 +1579,7 @@ msgstr "錯誤：不能用 sudo 以 root 身份執行《檔案》。"
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "請改用此指令：io.elementary.files-pkexec [資料夾]"
 
 #: src/Application.vala:107

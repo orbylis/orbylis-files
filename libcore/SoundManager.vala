@@ -17,7 +17,7 @@
 
     Authors : Jeremy Wootten <jeremywootten@gmail.com>
 
-    Some convenience wrappers around libcanberra for using sounds within com.oculusdesktop.files.
+    Some convenience wrappers around libcanberra for using sounds within org.orbylis.files.
 
  ***/
 
@@ -71,7 +71,7 @@ namespace PF {
 
     namespace Sound {
         const string APP_TITLE = "Files";
-        const string APP_ID = "com.oculusdesktop.files";
+        const string APP_ID = "org.orbylis.files";
         const string APP_LOGO = "system-file-manager";
         public const string THEME = "elementary";
         public const string DELETE = "trash-empty";

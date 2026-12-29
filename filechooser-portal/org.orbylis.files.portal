@@ -1,4 +1,4 @@
 [portal]
-DBusName=org.freedesktop.impl.portal.desktop.oculus.files
+DBusName=org.freedesktop.impl.portal.desktop.orbylis.files
 Interfaces=org.freedesktop.impl.portal.FileChooser
 UseIn=pantheon

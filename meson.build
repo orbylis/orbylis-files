@@ -1,5 +1,5 @@
 project(
-    'com.oculusdesktop.files',
+    'org.orbylis.files',
     'vala', 'c',
     version: '27.0',
     meson_version: '>= 0.59.0'

@@ -1674,7 +1674,7 @@ msgstr "Feil: Kjøring av filer med rot-tilgang ved bruk av sudo er ikke mulig."
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "Bruk kommandoen: io.elementary.files-pkexec [mappe]"
 
 #: src/Application.vala:107

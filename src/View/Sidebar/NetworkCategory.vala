@@ -21,7 +21,7 @@
  */
 
 public class Sidebar.NetworkCategory : Sidebar.Category {
-    /* Devices on the tailnet, from the oculus-tailscale session service (never started from here). */
+    /* Devices on the tailnet, from the orbylis-tailscale session service (never started from here). */
     private DBusProxy? tailscale = null;
 
     public NetworkCategory (SidebarWindow sidebar) {
@@ -39,7 +39,7 @@ public class Sidebar.NetworkCategory : Sidebar.Category {
         try {
             tailscale = yield new DBusProxy.for_bus (
                 BusType.SESSION, DBusProxyFlags.DO_NOT_AUTO_START, null,
-                "com.oculusdesktop.tailscale", "/com/oculusdesktop/Tailscale1", "com.oculusdesktop.Tailscale1", null
+                "org.orbylis.tailscale", "/org/orbylis/Tailscale1", "org.orbylis.Tailscale1", null
             );
             tailscale.g_properties_changed.connect (on_tailscale_changed);
             tailscale.notify["g-name-owner"].connect (on_tailscale_changed);
@@ -80,7 +80,7 @@ public class Sidebar.NetworkCategory : Sidebar.Category {
                 var item = add_place (
                     _("%s (Tailscale)").printf (name),
                     "sftp://%s/".printf (peer.get_string_member ("ip")),
-                    new ThemedIcon ("com.oculusdesktop.tailscale"),
+                    new ThemedIcon ("org.orbylis.tailscale"),
                     null
                 );
                 item.permanent = true;

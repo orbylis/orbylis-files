@@ -1,11 +1,11 @@
 #!/bin/sh
-# Runs the tests of a build on a private headless mutter and bus, never on the live desktop, with the Oculus SDK as
+# Runs the tests of a build on a private headless mutter and bus, never on the live desktop, with the Orbylis SDK as
 # /usr. Build first, in the SDK, including the tests: ninja -C BUILD meson-test-prereq
 #
 #   tests/run.sh BUILD [meson test arguments...]
 #
 # MARBLE_PREFIX is where a Marble newer than the SDK's is installed, if the build used one.
-# Needs mutter, dbus-daemon, python3-gobject, bwrap and the com.oculusdesktop.Sdk flatpak.
+# Needs mutter, dbus-daemon, python3-gobject, bwrap and the org.orbylis.Sdk flatpak.
 set -e
 # Everything, mutter included, on a bus of its own that starts no services
 if [ -z "${FILES_TEST_BUS:-}" ]; then
@@ -24,7 +24,7 @@ CONF
 fi
 build=$(realpath "$1"); shift
 source_dir=$(dirname "$(dirname "$(realpath "$0")")")
-sdk=${SDK:-/var/lib/flatpak/runtime/com.oculusdesktop.Sdk/x86_64/27.0/active/files}
+sdk=${SDK:-/var/lib/flatpak/runtime/org.orbylis.Sdk/x86_64/27.0/active/files}
 run=$(mktemp -d /tmp/files-tests-XXXXXX)
 chmod 700 "$run"
 mutter_pid=

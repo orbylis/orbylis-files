@@ -433,7 +433,7 @@ void test_network_mount () {
     assert_nonnull (row ("Entire Network"));
 }
 
-[DBus (name = "com.oculusdesktop.Tailscale1")]
+[DBus (name = "org.orbylis.Tailscale1")]
 public class FakeTailscale : Object {
     public string state { get; set; default = "Running"; }
     public string peers {
@@ -453,8 +453,8 @@ void test_tailscale () {
     try {
         var bus = Bus.get_sync (BusType.SESSION);
         var service = new FakeTailscale ();
-        tailscale_object = bus.register_object ("/com/oculusdesktop/Tailscale1", service);
-        tailscale_name = Bus.own_name_on_connection (bus, "com.oculusdesktop.tailscale", BusNameOwnerFlags.NONE);
+        tailscale_object = bus.register_object ("/org/orbylis/Tailscale1", service);
+        tailscale_name = Bus.own_name_on_connection (bus, "org.orbylis.tailscale", BusNameOwnerFlags.NONE);
 
         /* Only the peers that are on are offered */
         var peer = wait_row ("laptop (Tailscale)");
@@ -465,8 +465,8 @@ void test_tailscale () {
         var changed = new VariantBuilder (VariantType.VARDICT);
         changed.add ("{sv}", "State", new Variant.string (service.state));
         bus.emit_signal (
-            null, "/com/oculusdesktop/Tailscale1", "org.freedesktop.DBus.Properties", "PropertiesChanged",
-            new Variant ("(sa{sv}as)", "com.oculusdesktop.Tailscale1", changed, null)
+            null, "/org/orbylis/Tailscale1", "org.freedesktop.DBus.Properties", "PropertiesChanged",
+            new Variant ("(sa{sv}as)", "org.orbylis.Tailscale1", changed, null)
         );
         Harness.wait_until (() => row ("laptop (Tailscale)") == null, "the peer going");
     } catch (Error e) {
@@ -517,7 +517,7 @@ void test_plugin_items () {
 }
 
 void test_sections () {
-    var settings = new Settings ("io.elementary.files.preferences");
+    var settings = new Settings ("org.orbylis.files.preferences");
     var bookmarks = category ("Bookmarks");
     assert_true (bookmarks.expanded);
     bookmarks.expanded = false;

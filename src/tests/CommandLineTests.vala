@@ -2,7 +2,7 @@
 
 /* Runs the program in this process with the given arguments; only a subprocess may do this */
 int run (Files.Application app, string[] args) {
-    string[] argv = { "com.oculusdesktop.files" };
+    string[] argv = { "org.orbylis.files" };
     foreach (var arg in args) {
         argv += arg;
     }
@@ -37,7 +37,7 @@ void test_version () {
 
     Test.trap_subprocess (null, 0, 0);
     Test.trap_assert_passed ();
-    Test.trap_assert_stdout ("*com.oculusdesktop.files *");
+    Test.trap_assert_stdout ("*org.orbylis.files *");
 }
 
 void test_sudo_refused () {

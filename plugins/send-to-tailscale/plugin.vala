@@ -1,5 +1,5 @@
 /*
-* Copyright 2026 Oculus Desktop
+* Copyright 2026 Orbylis Desktop
 *
 * This program is free software; you can redistribute it and/or
 * modify it under the terms of the GNU General Public
@@ -12,11 +12,11 @@
 * General Public License for more details.
 */
 
-/* "Send to" a device on your tailnet, through the oculus-tailscale session service (Taildrop). */
+/* "Send to" a device on your tailnet, through the orbylis-tailscale session service (Taildrop). */
 public class Files.Plugins.SendToTailscale : Files.Plugins.Base {
-    private const string BUS_NAME = "com.oculusdesktop.tailscale";
-    private const string OBJECT_PATH = "/com/oculusdesktop/Tailscale1";
-    private const string INTERFACE = "com.oculusdesktop.Tailscale1";
+    private const string BUS_NAME = "org.orbylis.tailscale";
+    private const string OBJECT_PATH = "/org/orbylis/Tailscale1";
+    private const string INTERFACE = "org.orbylis.Tailscale1";
 
     private DBusConnection? bus = null;
 

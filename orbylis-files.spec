@@ -1,10 +1,10 @@
 
-Name:           oculus-files
+Name:           orbylis-files
 Version:        27.0
 Release:        %autorelease -b 23
-Summary:        File manager of Oculus Desktop
+Summary:        File manager of Orbylis Desktop
 License:        GPL-3.0-only AND GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-only
-URL:            https://github.com/oculus-desktop/oculus-files
+URL:            https://github.com/orbylis/orbylis-files
 # This spec lives in the source repository; the archive is "git archive" of the released commit
 Source0:        %{name}-%{version}.tar.gz
 
@@ -43,7 +43,7 @@ BuildRequires:  pkgconfig(sqlite3)
 BuildRequires:  pkgconfig(systemd)
 BuildRequires:  pkgconfig(json-glib-1.0)
 # Past folders are recorded and searched in the activity log
-Requires:       oculus-activity
+Requires:       orbylis-activity
 
 BuildRequires:  systemd-rpm-macros
 
@@ -52,7 +52,7 @@ Browse, search and organise files, and pick them in the file dialogs of other
 apps.
 
 It originated at elementary OS (https://github.com/elementary/files) and is now
-maintained by Oculus Desktop.
+maintained by Orbylis Desktop.
 
 %package devel
 Summary:        Development files for %{name}
@@ -70,7 +70,7 @@ Headers, bindings and pkg-config file of %{name}.
 
 %install
 %meson_install
-%find_lang com.oculusdesktop.files
+%find_lang org.orbylis.files
 
 %check
 # as the repositories' CI runs them: a virtual X display, no accessibility bus, software rendering
@@ -81,31 +81,31 @@ xvfb-run -a -s '-screen 0 1280x800x24' dbus-run-session -- meson test -C %{_vpat
     $(meson test -C %{_vpath_builddir} --list | grep -vE ':(MarlinIconInfoTests|ListModelTests|ClipboardTests|ThumbnailerTests)$')
 
 %post
-%systemd_user_post com.oculusdesktop.files.xdg-desktop-portal.service
+%systemd_user_post org.orbylis.files.xdg-desktop-portal.service
 
 %preun
-%systemd_user_preun com.oculusdesktop.files.xdg-desktop-portal.service
+%systemd_user_preun org.orbylis.files.xdg-desktop-portal.service
 
 %postun
-%systemd_user_postun com.oculusdesktop.files.xdg-desktop-portal.service
+%systemd_user_postun org.orbylis.files.xdg-desktop-portal.service
 
-%files -f com.oculusdesktop.files.lang
+%files -f org.orbylis.files.lang
 %license COPYING
-%{_bindir}/com.oculusdesktop.files
-%{_bindir}/com.oculusdesktop.files-daemon
-%{_bindir}/com.oculusdesktop.files-pkexec
-%{_userunitdir}/com.oculusdesktop.files.xdg-desktop-portal.service
-%{_libdir}/com.oculusdesktop.files/
+%{_bindir}/org.orbylis.files
+%{_bindir}/org.orbylis.files-daemon
+%{_bindir}/org.orbylis.files-pkexec
+%{_userunitdir}/org.orbylis.files.xdg-desktop-portal.service
+%{_libdir}/org.orbylis.files/
 %{_libdir}/libpantheon-files-core.so.8
 %{_libdir}/libpantheon-files-core.so.8.0.0
-%{_datadir}/applications/com.oculusdesktop.files.desktop
-%{_datadir}/dbus-1/services/com.oculusdesktop.files.Filemanager1.service
-%{_datadir}/dbus-1/services/com.oculusdesktop.files.service
-%{_datadir}/dbus-1/services/org.freedesktop.impl.portal.desktop.oculus.files.service
-%{_datadir}/glib-2.0/schemas/com.oculusdesktop.files.gschema.xml
-%{_metainfodir}/com.oculusdesktop.files.metainfo.xml
-%{_datadir}/polkit-1/actions/com.oculusdesktop.files.policy
-%{_datadir}/xdg-desktop-portal/portals/com.oculusdesktop.files.portal
+%{_datadir}/applications/org.orbylis.files.desktop
+%{_datadir}/dbus-1/services/org.orbylis.files.Filemanager1.service
+%{_datadir}/dbus-1/services/org.orbylis.files.service
+%{_datadir}/dbus-1/services/org.freedesktop.impl.portal.desktop.orbylis.files.service
+%{_datadir}/glib-2.0/schemas/org.orbylis.files.gschema.xml
+%{_metainfodir}/org.orbylis.files.metainfo.xml
+%{_datadir}/polkit-1/actions/org.orbylis.files.policy
+%{_datadir}/xdg-desktop-portal/portals/org.orbylis.files.portal
 
 %files devel
 %{_includedir}/pantheon-files-core/

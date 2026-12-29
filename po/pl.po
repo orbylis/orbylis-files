@@ -1663,7 +1663,7 @@ msgstr "Błąd: Uruchamianie Plików jako root przy użyciu sudo nie jest możli
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "Proszę użyć polecenia: io.elementary.files-pkexec [folder]"
 
 #: src/Application.vala:107

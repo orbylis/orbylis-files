@@ -1,11 +1,11 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the io.elementary.files package.
+# This file is distributed under the same license as the org.orbylis.files package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: io.elementary.files\n"
+"Project-Id-Version: org.orbylis.files\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 23:53-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -1586,7 +1586,7 @@ msgid "Error: Running Files as root using sudo is not possible."
 msgstr ""
 
 #: src/Application.vala:90
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr ""
 
 #: src/Application.vala:107

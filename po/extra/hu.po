@@ -20,23 +20,23 @@ msgstr ""
 "X-Generator: Weblate 5.11.4\n"
 "X-Launchpad-Export-Date: 2017-06-11 06:29+0000\n"
 
-#: data/io.elementary.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
+#: data/org.orbylis.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
 msgid "Files"
 msgstr "Fájlkezelő"
 
-#: data/io.elementary.files.desktop.in.in:6
+#: data/org.orbylis.files.desktop.in.in:6
 msgid "Browse your files"
 msgstr "Böngésszen a fájlok között"
 
-#: data/io.elementary.files.desktop.in.in:8
+#: data/org.orbylis.files.desktop.in.in:8
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "mappa;kezelő;felfedező;tárhely;fájlrendszer;"
 
-#: data/io.elementary.files.desktop.in.in:24
+#: data/org.orbylis.files.desktop.in.in:24
 msgid "New Window"
 msgstr "Új ablak"
 
-#: data/io.elementary.files.desktop.in.in:29
+#: data/org.orbylis.files.desktop.in.in:29
 msgid "New Window As Administrator"
 msgstr "Új ablak rendszergazdaként"
 

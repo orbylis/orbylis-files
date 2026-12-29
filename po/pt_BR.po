@@ -1647,7 +1647,7 @@ msgstr "Erro: Rodar Arquivos como root usando sudo não é possível."
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "Por favor use o comando: io.elementary.files-pkexec [pasta]"
 
 #: src/Application.vala:107

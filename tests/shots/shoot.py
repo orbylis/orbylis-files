@@ -5,7 +5,7 @@
 
 PREFIX is where the build is installed (an empty file named gtk3 in it marks a GTK 3 build). Compare two OUT folders
 with compare.py. Both builds get the same home folder, window, fonts and clicks.
-Needs mutter, python3-gobject, PipeWire and the Oculus SDK flatpak (its /usr holds the theme, icons and libraries).
+Needs mutter, python3-gobject, PipeWire and the Orbylis SDK flatpak (its /usr holds the theme, icons and libraries).
 """
 import argparse
 import os
@@ -18,7 +18,7 @@ import time
 import zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SDK = "/var/lib/flatpak/runtime/com.oculusdesktop.Sdk/x86_64/27.0/active/files"
+SDK = "/var/lib/flatpak/runtime/org.orbylis.Sdk/x86_64/27.0/active/files"
 INTER = "/usr/share/fonts/rsms-inter-fonts"
 # The same folder for every build, as it shows in the path bar and Properties
 RUN = "/tmp/files-shots"

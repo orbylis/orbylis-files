@@ -19,23 +19,23 @@ msgstr ""
 "X-Generator: Weblate 4.4.2\n"
 "X-Launchpad-Export-Date: 2017-06-11 06:29+0000\n"
 
-#: data/io.elementary.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
+#: data/org.orbylis.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
 msgid "Files"
 msgstr "파일"
 
-#: data/io.elementary.files.desktop.in.in:6
+#: data/org.orbylis.files.desktop.in.in:6
 msgid "Browse your files"
 msgstr "여러분의 파일을 찾아봅니다"
 
-#: data/io.elementary.files.desktop.in.in:8
+#: data/org.orbylis.files.desktop.in.in:8
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "폴더;관리자;찾아보기;디스크;파일시스템;"
 
-#: data/io.elementary.files.desktop.in.in:24
+#: data/org.orbylis.files.desktop.in.in:24
 msgid "New Window"
 msgstr "새 창"
 
-#: data/io.elementary.files.desktop.in.in:29
+#: data/org.orbylis.files.desktop.in.in:29
 msgid "New Window As Administrator"
 msgstr "관리자 권한으로 새 창 열기"
 

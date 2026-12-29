@@ -151,7 +151,7 @@ namespace Harness {
 
     private void reset_settings () {
         foreach (unowned var id in new string[] { "preferences", "icon-view", "list-view", "column-view", "file-chooser" }) {
-            var settings = new Settings ("io.elementary.files." + id);
+            var settings = new Settings ("org.orbylis.files." + id);
             foreach (unowned var key in settings.settings_schema.list_keys ()) {
                 settings.reset (key);
             }

@@ -1652,7 +1652,7 @@ msgstr ""
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "Utilice el comando: io.elementary.files-pkexec [carpeta]"
 
 #: src/Application.vala:107

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2016–2023 elementary, Inc. <contact@elementary.io> -->
 <component type="desktop-application">
-  <id>com.oculusdesktop.files</id>
-  <launchable type="desktop-id">com.oculusdesktop.files.desktop</launchable>
-  <translation type="gettext">com.oculusdesktop.files</translation>
+  <id>org.orbylis.files</id>
+  <launchable type="desktop-id">org.orbylis.files.desktop</launchable>
+  <translation type="gettext">org.orbylis.files</translation>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0+</project_license>
 
@@ -17,15 +17,15 @@
   <screenshots>
     <screenshot type="default">
       <caption>Quick access to settings like zoom levels and hidden files</caption>
-      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-desktop/HEAD/data/screenshot-grid.png</image>
+      <image>https://raw.githubusercontent.com/orbylis/orbylis-desktop/HEAD/data/screenshot-grid.png</image>
     </screenshot>
     <screenshot>
       <caption>See more metadata at a glance in List view</caption>
-      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-desktop/HEAD/data/screenshot-list.png</image>
+      <image>https://raw.githubusercontent.com/orbylis/orbylis-desktop/HEAD/data/screenshot-list.png</image>
     </screenshot>
     <screenshot>
       <caption>Browse complex trees faster with Column view</caption>
-      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-desktop/HEAD/data/screenshot-column.png</image>
+      <image>https://raw.githubusercontent.com/orbylis/orbylis-desktop/HEAD/data/screenshot-column.png</image>
     </screenshot>
   </screenshots>
 
@@ -50,19 +50,19 @@
   </supports>
 
 
-  <url type="homepage">https://oculusdesktop.com/</url>
-  <url type="bugtracker">https://github.com/oculus-desktop/os-image/issues</url>
-  <url type="help">https://oculusdesktop.com/help</url>
+  <url type="homepage">https://orbylis.org/</url>
+  <url type="bugtracker">https://github.com/orbylis/issues/issues</url>
+  <url type="help">https://orbylis.org/help</url>
 
-  <developer id="com.oculusdesktop">
-    <name>Oculus Desktop Project</name>
+  <developer id="org.orbylis">
+    <name>Orbylis Desktop Project</name>
   </developer>
-  <project_group>Oculus Desktop</project_group>
+  <project_group>Orbylis Desktop</project_group>
 
   <releases>
     <release version="27.0" date="2026-12-05" urgency="medium">
       <description>
-        <p>Part of Oculus Desktop 27.0.</p>
+        <p>Part of Orbylis Desktop 27.0.</p>
       </description>
     </release>
 

@@ -21,7 +21,7 @@
 
 [DBus (name = "org.freedesktop.impl.portal.FileChooser")]
 public class Files.FileChooserPortal : Object {
-    public const string BUS_NAME = "org.freedesktop.impl.portal.desktop.oculus.files";
+    public const string BUS_NAME = "org.freedesktop.impl.portal.desktop.orbylis.files";
 
     private HashTable<string, View.ChooserWindow> dialogs;
     private DBusConnection connection;

@@ -49,10 +49,10 @@ public class Files.Application : Gtk.Application {
     private uint portal_name_id = 0;
     static construct {
         /* GSettings parameters */
-        app_settings = new Settings ("io.elementary.files.preferences");
-        icon_view_settings = new Settings ("io.elementary.files.icon-view");
-        list_view_settings = new Settings ("io.elementary.files.list-view");
-        column_view_settings = new Settings ("io.elementary.files.column-view");
+        app_settings = new Settings ("org.orbylis.files.preferences");
+        icon_view_settings = new Settings ("org.orbylis.files.icon-view");
+        list_view_settings = new Settings ("org.orbylis.files.list-view");
+        column_view_settings = new Settings ("org.orbylis.files.column-view");
     }
 
     construct {
@@ -85,7 +85,7 @@ public class Files.Application : Gtk.Application {
 
     protected override int handle_local_options (GLib.VariantDict options) {
         if ("version" in options) {
-            stdout.printf ("com.oculusdesktop.files %s\n", Config.VERSION);
+            stdout.printf ("org.orbylis.files %s\n", Config.VERSION);
             return Posix.EXIT_SUCCESS;
         }
 
@@ -93,7 +93,7 @@ public class Files.Application : Gtk.Application {
         if (Files.is_admin () && GLib.Environment.get_variable ("PKEXEC_UID") == null) {
             stderr.printf (
                 _("Error: Running Files as root using sudo is not possible.") + " " +
-                _("Please use the command: com.oculusdesktop.files-pkexec [folder]")
+                _("Please use the command: org.orbylis.files-pkexec [folder]")
             );
 
             return Posix.EXIT_FAILURE;
@@ -173,7 +173,7 @@ public class Files.Application : Gtk.Application {
 #endif
 
         var app_provider = new Gtk.CssProvider ();
-        app_provider.load_from_resource ("/com/oculusdesktop/files/Application.css");
+        app_provider.load_from_resource ("/org/orbylis/files/Application.css");
         /* For the sheet's dark rules to follow the desktop */
         Gtk.Settings.get_default ().bind_property ("gtk-interface-color-scheme", app_provider, "prefers-color-scheme",
                                                    BindingFlags.SYNC_CREATE);

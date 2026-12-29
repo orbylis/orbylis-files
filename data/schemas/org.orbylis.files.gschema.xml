@@ -5,7 +5,7 @@
     <value value="1" nick="list"/>
     <value value="2" nick="miller_columns"/>
   </enum>
-  <enum id="io.elementary.files.ZoomLevel">
+  <enum id="org.orbylis.files.ZoomLevel">
     <value value="0" nick="smallest"/>
     <value value="1" nick="smaller"/>
     <value value="2" nick="small"/>
@@ -29,7 +29,7 @@
     <value value="3" nick="maximized"/>
   </enum>
 
-  <schema path="/io/elementary/files/preferences/" id="io.elementary.files.preferences">
+  <schema path="/org/orbylis/files/preferences/" id="org.orbylis.files.preferences">
     <key type="b" name="show-remote-thumbnails">
       <default>true</default>
       <summary>Thumbnail remote files</summary>
@@ -129,69 +129,69 @@
     </key>
   </schema>
 
-  <schema path="/io/elementary/files/icon-view/" id="io.elementary.files.icon-view">
-    <key name="default-zoom-level" enum="io.elementary.files.ZoomLevel">
+  <schema path="/org/orbylis/files/icon-view/" id="org.orbylis.files.icon-view">
+    <key name="default-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'large'</default>
       <summary>Icon default zoom level</summary>
       <description>Default Zoom level used by the icon view.</description>
     </key>
-    <key name="zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'large'</default>
       <summary>Icon zoom level</summary>
       <description>Zoom level used by the Icon View.</description>
     </key>
-    <key name="minimum-zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="minimum-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'normal'</default>
       <summary>Minimum icon zoom level</summary>
       <description>The minimum zoom level used by the Icon View.</description>
     </key>
-    <key name="maximum-zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="maximum-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'largest'</default>
       <summary>Maximum icon zoom level</summary>
       <description>The maximum zoom level used by the Icon View.</description>
     </key>
   </schema>
 
-  <schema path="/io/elementary/files/list-view/" id="io.elementary.files.list-view">
-    <key name="default-zoom-level" enum="io.elementary.files.ZoomLevel">
+  <schema path="/org/orbylis/files/list-view/" id="org.orbylis.files.list-view">
+    <key name="default-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'small'</default>
       <summary>icon default zoom level</summary>
       <description>Default Zoom level used by the List View.</description>
     </key>
-    <key name="zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'small'</default>
       <summary>icon zoom level</summary>
       <description>Zoom level used by the List View.</description>
     </key>
-    <key name="minimum-zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="minimum-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'smallest'</default>
       <summary>Minimum icon zoom level</summary>
       <description>The minimum zoom level used by the List View.</description>
     </key>
-    <key name="maximum-zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="maximum-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'large'</default>
       <summary>Maximum icon zoom level</summary>
       <description>The maximum zoom level used by the List View.</description>
     </key>
   </schema>
 
-  <schema path="/io/elementary/files/column-view/" id="io.elementary.files.column-view">
-    <key name="default-zoom-level" enum="io.elementary.files.ZoomLevel">
+  <schema path="/org/orbylis/files/column-view/" id="org.orbylis.files.column-view">
+    <key name="default-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'small'</default>
       <summary>icon default zoom level</summary>
       <description>Default Zoom level used by the Miller Column View.</description>
     </key>
-    <key name="zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'small'</default>
       <summary>icon zoom level</summary>
       <description>Zoom level used by the Miller Column View.</description>
     </key>
-    <key name="minimum-zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="minimum-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'smallest'</default>
       <summary>Minimum icon zoom level</summary>
       <description>The minimum zoom level used by the Miller Column.</description>
     </key>
-    <key name="maximum-zoom-level" enum="io.elementary.files.ZoomLevel">
+    <key name="maximum-zoom-level" enum="org.orbylis.files.ZoomLevel">
       <default>'normal'</default>
       <summary>Maximum icon zoom level</summary>
       <description>The maximum zoom level used by the Miller Column View.</description>
@@ -203,7 +203,7 @@
     </key>
   </schema>
 
-  <schema path="/io/elementary/files/file-chooser/" id="io.elementary.files.file-chooser">
+  <schema path="/org/orbylis/files/file-chooser/" id="org.orbylis.files.file-chooser">
     <key name="view-mode" enum="viewmode">
       <default>'icon'</default>
       <summary>View mode of the file chooser</summary>

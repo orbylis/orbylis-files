@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=org.freedesktop.impl.portal.desktop.orbylis.files
+Exec=@bindir@/org.orbylis.files --portal
+SystemdService=org.orbylis.files.xdg-desktop-portal.service

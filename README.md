@@ -41,9 +41,9 @@ plugins and the file chooser portal.
 To run the tests without touching your desktop, build them (`ninja meson-test-prereq`), then from the source
 directory run `tests/run.sh build`.
 
-To install, use `ninja install`, then execute with `com.oculusdesktop.files`
+To install, use `ninja install`, then execute with `org.orbylis.files`
 
 ```bash
 sudo ninja install
-com.oculusdesktop.files
+org.orbylis.files
 ```

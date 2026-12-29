@@ -109,7 +109,7 @@ pantheon_files_core_pkgconfig = pkg.generate(
     subdirs: pantheon_files_core_name,
     filebase: pantheon_files_core_name,
     name: 'elementary Files Core Library',
-    description: 'Core library used by com.oculusdesktop.files and by io.elementary.file-chooser',
+    description: 'Core library used by org.orbylis.files and by io.elementary.file-chooser',
     version: meson.project_version(),
 )
 

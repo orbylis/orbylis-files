@@ -502,7 +502,7 @@ void test_dialog_actions () {
     window.activate_action ("view-mode", new Variant.uint32 (Files.ViewMode.LIST));
     Harness.wait_until (() => content.view_mode == Files.ViewMode.LIST && !content.is_loading, "list view");
     Harness.spin (300);
-    assert_cmpint (new Settings ("io.elementary.files.file-chooser").get_enum ("view-mode"), CompareOperator.EQ,
+    assert_cmpint (new Settings ("org.orbylis.files.file-chooser").get_enum ("view-mode"), CompareOperator.EQ,
                    Files.ViewMode.LIST);
 
     var view = ((Files.View.Slot) content.view).get_directory_view ();

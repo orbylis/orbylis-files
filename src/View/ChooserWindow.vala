@@ -1,7 +1,7 @@
 /*
  * SPDX-License-Identifier: LGPL-2.1-or-later
  * SPDX-FileCopyrightText: 2021 elementary, Inc. (https://elementary.io)
- *                         2026 Oculus Desktop
+ *                         2026 Orbylis Desktop
  */
 
 [DBus (name = "org.freedesktop.impl.portal.Request")]
@@ -111,8 +111,8 @@ public class Files.View.ChooserWindow : Gtk.ApplicationWindow, Files.View.ViewHo
     }
 
     construct {
-        settings = new Settings ("io.elementary.files.file-chooser");
-        app_preferences = new Settings ("io.elementary.files.preferences");
+        settings = new Settings ("org.orbylis.files.file-chooser");
+        app_preferences = new Settings ("org.orbylis.files.preferences");
 
         options = new Files.ChooserOptions () {
             directories = action == Gtk.FileChooserAction.SELECT_FOLDER

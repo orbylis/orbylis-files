@@ -1,20 +1,20 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
-/* The desktop's activity log (oculus-activity): Files records the folders it is taken to and searches them again.
+/* The desktop's activity log (orbylis-activity): Files records the folders it is taken to and searches them again.
  * Files that are opened reach the log through GTK's recent list. Without the service none of this does anything. */
 namespace Files {
-    [DBus (name = "com.oculusdesktop.Activity1")]
+    [DBus (name = "org.orbylis.Activity1")]
     public interface ActivityLog : Object {
         public abstract async void record (HashTable<string, Variant> values) throws Error;
         public abstract async HashTable<string, Variant>[] search (string term, string kind, uint limit,
                                                                   Cancellable? cancellable) throws Error;
 
         public static async ActivityLog connect_service () throws Error {
-            return yield Bus.get_proxy<ActivityLog> (BusType.SESSION, "com.oculusdesktop.Activity1",
-                                                     "/com/oculusdesktop/Activity1",
+            return yield Bus.get_proxy<ActivityLog> (BusType.SESSION, "org.orbylis.Activity1",
+                                                     "/org/orbylis/Activity1",
                                                      DBusProxyFlags.DO_NOT_LOAD_PROPERTIES
                                                      | DBusProxyFlags.DO_NOT_CONNECT_SIGNALS);
         }

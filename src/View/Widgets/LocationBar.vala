@@ -1,7 +1,7 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
  * SPDX-FileCopyrightText: 2015-2024 elementary, Inc. (https://elementary.io)
- *                         2026 Oculus Desktop Project
+ *                         2026 Orbylis Desktop Project
  */
 
 namespace Files.View.Chrome {

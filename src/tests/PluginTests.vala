@@ -38,7 +38,7 @@ public class FakeContractor : Object {
 }
 
 /* A stand-in for the Tailscale service */
-[DBus (name = "com.oculusdesktop.Tailscale1")]
+[DBus (name = "org.orbylis.Tailscale1")]
 public class FakeTailscale : Object {
     private static string asked = "";
 
@@ -84,9 +84,9 @@ void* serve () {
         connection.register_object ("/io/elementary/contractor", new FakeContractor ());
         connection.call_sync ("org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus", "RequestName",
                               new Variant ("(su)", "io.elementary.Contractor", 0), null, DBusCallFlags.NONE, -1);
-        connection.register_object ("/com/oculusdesktop/Tailscale1", new FakeTailscale ());
+        connection.register_object ("/org/orbylis/Tailscale1", new FakeTailscale ());
         connection.call_sync ("org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus", "RequestName",
-                              new Variant ("(su)", "com.oculusdesktop.tailscale", 0), null, DBusCallFlags.NONE, -1);
+                              new Variant ("(su)", "org.orbylis.tailscale", 0), null, DBusCallFlags.NONE, -1);
         services_ready = true;
         new MainLoop (context).run ();
     } catch (Error e) {

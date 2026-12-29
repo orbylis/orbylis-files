@@ -7,7 +7,7 @@ export HOME=$RUN/home XDG_CONFIG_HOME=$RUN/config XDG_DATA_HOME=$RUN/data XDG_CA
 export GDK_BACKEND=wayland GSK_RENDERER=cairo GTK_A11Y=none NO_AT_BRIDGE=1 GSETTINGS_BACKEND=keyfile
 # No system bus: Granite would otherwise take the colour scheme of whoever runs this, and the mounts would differ
 export DBUS_SYSTEM_BUS_ADDRESS=unix:path=/nonexistent GIO_USE_VOLUME_MONITOR=unix GIO_USE_VFS=local
-export LANG=C.UTF-8 LC_ALL=C.UTF-8 TZ=UTC USER=oculus
+export LANG=C.UTF-8 LC_ALL=C.UTF-8 TZ=UTC USER=orbylis
 dark=0
 [ "$SCHEME" = dark ] && dark=1
 theme=io.elementary.stylesheet.blueberry
@@ -50,4 +50,4 @@ EOF
 
 export GSETTINGS_SCHEMA_DIR=$STAGE/share/glib-2.0/schemas XDG_DATA_DIRS=$STAGE/share:/usr/share
 export LD_LIBRARY_PATH=$STAGE/lib:$STAGE/lib64${MARBLE_PREFIX:+:$MARBLE_PREFIX/lib:$MARBLE_PREFIX/lib64}
-exec ${WRAP:-} "$STAGE/bin/com.oculusdesktop.files" "$@"
+exec ${WRAP:-} "$STAGE/bin/org.orbylis.files" "$@"

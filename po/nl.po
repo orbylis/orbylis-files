@@ -1658,7 +1658,7 @@ msgstr "Fout: Het uitvoeren van Bestanden als root met sudo is niet mogelijk."
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "Gebruik alstublieft het commando: io.elementary.files-pkexec [map]"
 
 #: src/Application.vala:107

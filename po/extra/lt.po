@@ -22,23 +22,23 @@ msgstr ""
 "X-Generator: Weblate 3.7.1\n"
 "X-Launchpad-Export-Date: 2017-06-11 06:29+0000\n"
 
-#: data/io.elementary.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
+#: data/org.orbylis.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
 msgid "Files"
 msgstr "Failai"
 
-#: data/io.elementary.files.desktop.in.in:6
+#: data/org.orbylis.files.desktop.in.in:6
 msgid "Browse your files"
 msgstr "Naršyti failus"
 
-#: data/io.elementary.files.desktop.in.in:8
+#: data/org.orbylis.files.desktop.in.in:8
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "aplankas;tvarkytuvė;naršyti;diskas;failų sistema;"
 
-#: data/io.elementary.files.desktop.in.in:24
+#: data/org.orbylis.files.desktop.in.in:24
 msgid "New Window"
 msgstr "Naujas langas"
 
-#: data/io.elementary.files.desktop.in.in:29
+#: data/org.orbylis.files.desktop.in.in:29
 msgid "New Window As Administrator"
 msgstr "Naujas langas administratoriaus teisėmis"
 

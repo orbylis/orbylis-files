@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  */
 
 /**
@@ -21,7 +21,7 @@ namespace Files.PortalStyle {
         "#8a715e", "#667885", "#e7c591"
     };
 
-    private const string NOBODY = "com.oculusdesktop.files.NoPortal";
+    private const string NOBODY = "org.orbylis.files.NoPortal";
 
     private DBusConnection session_bus;
 
@@ -94,7 +94,7 @@ namespace Files.PortalStyle {
             this.display = display;
             gtk = Gtk.Settings.get_for_display (display);
 
-            var schema = SettingsSchemaSource.get_default ().lookup ("io.elementary.settings-daemon.a11y", true);
+            var schema = SettingsSchemaSource.get_default ().lookup ("org.orbylis.settings-daemon.a11y", true);
             if (schema != null && schema.has_key ("contrast")) {
                 accessibility = new Settings.full (schema, null, null);
                 accessibility.changed["contrast"].connect (apply_contrast);
@@ -171,7 +171,7 @@ namespace Files.PortalStyle {
             try {
                 Bus.get_sync (BusType.SYSTEM).signal_subscribe (
                     "org.freedesktop.Accounts", "org.freedesktop.DBus.Properties", "PropertiesChanged", null,
-                    "io.elementary.SettingsDaemon.AccountsService", DBusSignalFlags.NONE, () => apply_accent ()
+                    "org.orbylis.SettingsDaemon.AccountsService", DBusSignalFlags.NONE, () => apply_accent ()
                 );
             } catch (Error e) {
                 debug ("The account's accent colour is not watched: %s", e.message);
@@ -192,7 +192,7 @@ namespace Files.PortalStyle {
             user.get ("(o)", out path);
             var reply = bus.call_sync (
                 "org.freedesktop.Accounts", path, "org.freedesktop.DBus.Properties", "Get",
-                new Variant ("(ss)", "io.elementary.SettingsDaemon.AccountsService", "AccentColor"),
+                new Variant ("(ss)", "org.orbylis.SettingsDaemon.AccountsService", "AccentColor"),
                 new VariantType ("(v)"), DBusCallFlags.NONE, 1000
             );
             Variant value;

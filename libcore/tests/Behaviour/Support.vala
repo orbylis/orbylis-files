@@ -37,7 +37,7 @@ namespace TestSupport {
         }
 
         try {
-            application = new Gtk.Application ("com.oculusdesktop.files.Test", ApplicationFlags.NON_UNIQUE);
+            application = new Gtk.Application ("org.orbylis.files.Test", ApplicationFlags.NON_UNIQUE);
             application.register ();
             GLib.Application.set_default (application);
         } catch (Error e) {

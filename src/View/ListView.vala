@@ -1,7 +1,7 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
  * SPDX-FileCopyrightText: 2015-2020 elementary LLC <https://elementary.io>
- *                         2026 Oculus Desktop Project
+ *                         2026 Orbylis Desktop Project
  */
 
 public class Files.ListView : Files.AbstractDirectoryView {

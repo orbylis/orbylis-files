@@ -1654,7 +1654,7 @@ msgstr "Ошибка: запуск Файлов от имени root через 
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "Пожалуйста, используйте команду: io.elementary.files-pkexec [папка]"
 
 #: src/Application.vala:107

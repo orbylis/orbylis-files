@@ -1,7 +1,7 @@
 /*
  * SPDX-License-Identifier: LGPL-2.1-or-later
  * SPDX-FileCopyrightText: 2021 elementary LLC <https://elementary.io>
- *                         2026 Oculus Desktop
+ *                         2026 Orbylis Desktop
  *
  * Authored by: David Hewitt <davidmhewitt@gmail.com>
  */

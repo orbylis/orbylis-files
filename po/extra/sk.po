@@ -20,23 +20,23 @@ msgstr ""
 "X-Generator: Weblate 4.4.2\n"
 "X-Launchpad-Export-Date: 2017-06-11 06:29+0000\n"
 
-#: data/io.elementary.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
+#: data/org.orbylis.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
 msgid "Files"
 msgstr "Súbory"
 
-#: data/io.elementary.files.desktop.in.in:6
+#: data/org.orbylis.files.desktop.in.in:6
 msgid "Browse your files"
 msgstr "Prehliadajte svoje súbory"
 
-#: data/io.elementary.files.desktop.in.in:8
+#: data/org.orbylis.files.desktop.in.in:8
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "priečinok;správca;prehliadať;disk;súborový systém;"
 
-#: data/io.elementary.files.desktop.in.in:24
+#: data/org.orbylis.files.desktop.in.in:24
 msgid "New Window"
 msgstr "Nové okno"
 
-#: data/io.elementary.files.desktop.in.in:29
+#: data/org.orbylis.files.desktop.in.in:29
 msgid "New Window As Administrator"
 msgstr "Nové okno v režime správcu"
 

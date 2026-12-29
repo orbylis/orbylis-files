@@ -18,9 +18,9 @@ public class Files.AppMenu : Gtk.Popover {
     private static Settings list_view_settings;
 
     static construct {
-        column_view_settings = new Settings ("io.elementary.files.column-view");
-        icon_view_settings = new Settings ("io.elementary.files.icon-view");
-        list_view_settings = new Settings ("io.elementary.files.list-view");
+        column_view_settings = new Settings ("org.orbylis.files.column-view");
+        icon_view_settings = new Settings ("org.orbylis.files.icon-view");
+        list_view_settings = new Settings ("org.orbylis.files.list-view");
     }
 
     construct {
@@ -177,7 +177,7 @@ public class Files.AppMenu : Gtk.Popover {
         list_view_settings.changed["zoom-level"].connect (on_zoom_setting_changed);
         column_view_settings.changed["zoom-level"].connect (on_zoom_setting_changed);
 
-        var app_settings = new Settings ("io.elementary.files.preferences");
+        var app_settings = new Settings ("org.orbylis.files.preferences");
         app_settings.changed["default-viewmode"].connect (on_zoom_setting_changed);
 
         // Initialize and connect dateformat buttons

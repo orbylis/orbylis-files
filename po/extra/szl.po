@@ -14,25 +14,25 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 3.9.1\n"
 
-#: data/io.elementary.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
+#: data/org.orbylis.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
 msgid "Files"
 msgstr "Zbiory"
 
-#: data/io.elementary.files.desktop.in.in:6
+#: data/org.orbylis.files.desktop.in.in:6
 msgid "Browse your files"
 msgstr ""
 
-#: data/io.elementary.files.desktop.in.in:8
+#: data/org.orbylis.files.desktop.in.in:8
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr ""
 "katalog;folder;mynedżer;menadżer;manadżer;manedżer;manager;eksploruj;eksploratōr;dysk;systym "
 "zbiorōw;"
 
-#: data/io.elementary.files.desktop.in.in:24
+#: data/org.orbylis.files.desktop.in.in:24
 msgid "New Window"
 msgstr "Nowe ôkno"
 
-#: data/io.elementary.files.desktop.in.in:29
+#: data/org.orbylis.files.desktop.in.in:29
 msgid "New Window As Administrator"
 msgstr ""
 

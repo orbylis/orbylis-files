@@ -1642,7 +1642,7 @@ msgstr "Fel: Det är inte möjligt att köra Filer som root med sudo."
 
 #: src/Application.vala:90
 #, fuzzy
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr "Använd kommandot: io.elementary.files-pkexec [mapp]"
 
 #: src/Application.vala:107

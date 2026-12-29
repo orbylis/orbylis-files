@@ -73,7 +73,7 @@ void test_escape () {
 }
 
 void test_hidden_files () {
-    var settings = new Settings ("io.elementary.files.preferences");
+    var settings = new Settings ("org.orbylis.files.preferences");
     foreach (var mode in MODES) {
         open (root, mode);
         assert_cmpuint (shown (), CompareOperator.EQ, 4);
@@ -98,7 +98,7 @@ void test_hidden_files () {
 
 /* With hidden files on from the start, the folders shown inside the open one list theirs too */
 void test_hidden_in_subfolders () {
-    var settings = new Settings ("io.elementary.files.preferences");
+    var settings = new Settings ("org.orbylis.files.preferences");
     settings.set_boolean ("show-hiddenfiles", true);
     var dir = Harness.scratch ("hidden-subfolders");
     var child = Harness.mkdir (dir, "child");
@@ -237,7 +237,7 @@ void test_sorting () {
         assert_cmpstr (order (), CompareOperator.EQ, "child three.log two.txt one.txt");
         view_action ("background", "sort-by", new Variant.string ("name"));
 
-        var settings = new Settings ("io.elementary.files.preferences");
+        var settings = new Settings ("org.orbylis.files.preferences");
         settings.set_boolean ("sort-directories-first", false);
         Harness.spin ();
         assert_cmpstr (order (), CompareOperator.EQ, "child one.txt three.log two.txt");

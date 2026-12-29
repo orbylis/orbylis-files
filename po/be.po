@@ -1648,7 +1648,7 @@ msgid "Error: Running Files as root using sudo is not possible."
 msgstr ""
 
 #: src/Application.vala:90
-msgid "Please use the command: com.oculusdesktop.files-pkexec [folder]"
+msgid "Please use the command: org.orbylis.files-pkexec [folder]"
 msgstr ""
 
 #: src/Application.vala:107
