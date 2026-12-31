@@ -35,6 +35,8 @@ Requires:       glib2 >= 2.91
 BuildRequires:  pkgconfig(gmodule-2.0)
 BuildRequires:  pkgconfig(gobject-2.0)
 BuildRequires:  pkgconfig(libcanberra)
+# Named, so that nothing picks the 1.9 headers: both versions are in Fedora
+BuildRequires:  libgit2_2.0-devel
 BuildRequires:  pkgconfig(libgit2-glib-1.0)
 BuildRequires:  pkgconfig(libportal)
 BuildRequires:  pkgconfig(pango)
