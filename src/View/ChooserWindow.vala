@@ -339,10 +339,18 @@ public class Files.View.ChooserWindow : Gtk.ApplicationWindow, Files.View.ViewHo
 
         var box = new Gtk.Box (VERTICAL, 0);
         box.append (paned);
-        box.append (new Gtk.Separator (HORIZONTAL));
-        box.append (choices_box);
-        box.append (action_box);
+
+        var footer = new Gtk.Box (VERTICAL, 0);
+        footer.append (new Gtk.Separator (HORIZONTAL));
+        footer.append (choices_box);
+        footer.append (action_box);
+        box.append (footer);
         child = box;
+
+        /* As in Files: under Stained Glass the header and sidebar are see-through, and the rest is painted */
+        add_css_class ("glass");
+        content_box.add_css_class (Granite.STYLE_CLASS_BACKGROUND);
+        footer.add_css_class (Granite.STYLE_CLASS_BACKGROUND);
 
         location_bar.file_chosen.connect (on_file_chosen);
         location_bar.path_change_request.connect (on_location_path_change_request);

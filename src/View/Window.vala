@@ -256,6 +256,11 @@ public class Files.View.Window : Gtk.ApplicationWindow, Files.View.ViewHost {
         };
         Marble.style_tab_bar (tab_bar, Marble.TabStyle.LINED);
 
+        /* Under Stained Glass the header, sidebar and tabs are see-through, so the views are painted. Other themes
+           have no rules for "glass". */
+        add_css_class ("glass");
+        tab_view.add_css_class (Granite.STYLE_CLASS_BACKGROUND);
+
         var tab_box = new Gtk.Box (VERTICAL, 0);
         tab_box.append (tab_bar);
         tab_box.append (tab_view);
